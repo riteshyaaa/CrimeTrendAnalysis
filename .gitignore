@@ -1,6 +1,93 @@
-node_modules
-dist
-.DS_Store
-server/public
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+.yarn/
+.npm
+
+# Production build files
+dist/
+build/
+server/public/
+dist-ssr
+*.local
+
+# Build config
 vite.config.ts.*
+
+# Environment files
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and Editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Debug logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Testing
+/coverage
+.nyc_output
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# TypeScript
+*.tsbuildinfo
+
+# Archive files
 *.tar.gz
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Misc
+.cache
+.temp
+.tmp
+*.pem
+.vercel
+.netlify
+
+# Database
+*.sqlite
+*.sqlite3
+/drizzle/migrations/
+
+# Temporary files
+*.swp
+*.swo
+*~
