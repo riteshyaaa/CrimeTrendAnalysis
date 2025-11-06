@@ -78,13 +78,7 @@ This will start:
 The application will be available at:
 - Frontend and API: [http://localhost:5000](http://localhost:5000)
 
-## Features
 
-- Interactive crime data visualization
-- Map view for geographical crime distribution
-- Statistical analysis and trend charts
-- Crime data entry and management
-- Filtering and search capabilities
 
 ## Available Scripts
 
@@ -93,54 +87,3 @@ The application will be available at:
 - `npm run start` - Start the production server
 - `npm run check` - Run TypeScript type checking
 - `npm run db:push` - Update database schema
-
-## Technology Stack
-
-- **Frontend**:
-  - React
-  - TypeScript
-  - Vite
-  - TailwindCSS
-  - React Query
-  - Recharts
-  - React Leaflet
-
-- **Backend**:
-  - Express.js
-  - TypeScript
-  - Drizzle ORM
-  - PostgreSQL (via Neon)
-
-## Contributing
-
-1. Create a feature branch
-2. Make your changes
-3. Submit a pull request
-
-## Troubleshooting
-
-### Common Issues
-
-1. **Port already in use**
-   - Check if another process is using port 5000
-   - Kill the process or change the port in server/index.ts
-
-2. **Build errors**
-   - Make sure all dependencies are installed
-   - Clear the dist directory and rebuild
-
-3. **Database connection issues**
-   - Verify database credentials
-   - Check network connectivity
-   - Ensure database schema is up to date
-
-### Getting Help
-
-If you encounter any issues:
-1. Check the error logs
-2. Review the documentation
-3. Submit an issue on the repository
-
-## License
-
-MIT
